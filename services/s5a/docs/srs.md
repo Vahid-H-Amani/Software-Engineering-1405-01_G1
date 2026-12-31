@@ -246,17 +246,13 @@ From Phase 3: non-functional requirements, including constraints. Copy the block
 
 ## 7. Cross-service needs
 
-<!--
-From Phase 3: the cross-service needs table, with one new first column for the need ID (N-01, N-02, …). An ID is unique in this file and is never reused.
-- Provider: the service or team code from catalog/services.yaml, such as S5 or C1.
-- When needed: at request time, or on every change in the provider.
-- Behavior when unavailable: stop and inform the user (fail-closed), or continue with less data (graceful degradation), and how.
-- In Phase 2 description: Yes, or New need.
-Other teams refer to a row as <your code>:N-01. In Phase 4, each row becomes one Contract request issue.
--->
-
-| ID | Provider | Data or capability | When needed | Related to | Behavior when unavailable | In Phase 2 description |
-| --- | --- | --- | --- | --- | --- | --- |
+| سرویس فراهم‌کننده | داده یا قابلیت | زمان نیاز | مرتبط با | در نبود آن | در شرح فاز 2 |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| S4، S7، S8 | دریافت عکس‌ها و سایر رسانه‌های ثبت‌شده توسط کاربران | هنگام بارگذاری رسانه توسط کاربران | US-01 | بارگذاری رسانه تا زمان برقراری ارتباط مجدداً تلاش شود؛ رسانه نباید به‌عنوان محتوای دریافت‌شده و آماده انتشار در نظر گرفته شود. | آمده است |
+| S2 | مجوز نظر امضاشده و یک‌بار مصرف برای کاربری که حضور او در سفر یا مکان مربوط تأیید شده است | هنگام ثبت نظر مربوط به سفر یا مکان | US-04 | ثبت نظر متوقف شود و پیام مناسب به کاربر نمایش داده شود؛ بدون مجوز معتبر، نظر پذیرفته نشود. | آمده است |
+| S3 | مجوز نظر امضاشده و یک‌بار مصرف برای شرکت‌کننده‌ای که حضورش در تجربه یا رویداد تأیید شده است | هنگام ثبت نظر درباره تجربه یا رویداد | US-04 | ثبت نظر متوقف شود و کاربر از در دسترس نبودن تأیید حضور مطلع شود؛ نظر بدون مجوز پذیرفته نشود. | آمده است |
+| S4 | مجوز نظر امضاشده و یک‌بار مصرف برای کاربری که مسیر را پیموده است | هنگام ثبت نظر درباره مسیر پیموده‌شده | US-04 | ثبت نظر متوقف شود؛ تا دریافت مجوز معتبر، نظر نباید ثبت یا تأیید شود. | آمده است |
+| S7 | گزارش آسیب واردشده به یک اثر تاریخی برای به‌روزرسانی وضعیت آن اثر | پس از ثبت گزارش آسیب | US-09 | گزارش در صف ارسال باقی بماند و تا زمان برقراری ارتباط مجدداً ارسال شود. | آمده است |
 
 ## 8. Traceability matrix
 
