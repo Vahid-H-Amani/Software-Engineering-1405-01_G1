@@ -60,6 +60,16 @@ erDiagram
         timestamptz updated_at
     }
 
+    s5b_review_voucher ||--o| s5b_review : authorizes
+    s5b_review ||--o{ s5b_media : attaches
+    s5b_media ||--o{ s5b_media_variant : produces
+
+```
+
+```mermaid
+
+erDiagram
+
     s5b_place_feature {
         bigint id PK
         bigint place_id
@@ -70,6 +80,11 @@ erDiagram
         timestamptz created_at
         timestamptz updated_at
     }
+
+```
+
+```mermaid
+erDiagram
 
     s5b_damage_report {
         bigint id PK
@@ -83,6 +98,11 @@ erDiagram
         timestamptz updated_at
     }
 
+```
+
+```mermaid
+erDiagram
+
     s5b_moderation_action {
         bigint id PK
         varchar entity_type
@@ -95,14 +115,25 @@ erDiagram
         timestamptz created_at
     }
 
-    s5b_place_rating_snapshot {
+  
+
+
+```
+
+
+```mermaid
+erDiagram
+  s5b_place_rating_snapshot {
         bigint place_id PK
         numeric bayesian_score
         int accepted_count
         bigint calculation_version
         timestamptz computed_at
     }
+```
 
+```mermaid
+erDiagram
     s5b_organizer_trust_snapshot {
         bigint organizer_id PK
         numeric trust_score
@@ -110,12 +141,8 @@ erDiagram
         bigint calculation_version
         timestamptz computed_at
     }
-
-    s5b_review_voucher ||--o| s5b_review : authorizes
-    s5b_review ||--o{ s5b_media : attaches
-    s5b_media ||--o{ s5b_media_variant : produces
-
 ```
+
 
 # Explanations of Tables
 
